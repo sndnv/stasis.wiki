@@ -33,3 +33,5 @@ suggestions. It also seems like a reasonable maximum chunk size as each one of t
 
 > The actual limit for each chunk is configurable via [`stasis.client.ops.backup.max-part-size`](../blob/master/client/src/main/resources/reference.conf)
 > and is by default also 4 GB; regardless of the value of that parameter, the limit set in `AES.scala` cannot be exceeded.
+
+> For more information, see https://crypto.stackexchange.com/q/31793 and https://crypto.stackexchange.com/q/44113

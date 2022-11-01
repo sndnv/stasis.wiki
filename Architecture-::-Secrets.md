@@ -13,8 +13,8 @@ not related to it.
 ## Secrets and Secret Derivation
 
 * [`UserPassword`](../blob/master/client/src/main/scala/stasis/client/encryption/secrets/UserPassword.scala)
-    * [`UserHashedAuthenticationPassword`](../blob/master/client/src/main/scala/stasis/client/encryption/secrets/UserHashedAuthenticationPassword.scala) -
-      avoids sending the original user password outside the local device
+    * [`UserAuthenticationPassword`](../blob/master/client/src/main/scala/stasis/client/encryption/secrets/UserAuthenticationPassword.scala) -
+      if hashing is enabled (the default), avoids sending the original user password outside the local device
     * [`UserHashedEncryptionPassword`](../blob/master/client/src/main/scala/stasis/client/encryption/secrets/UserHashedEncryptionPassword.scala) -
       avoids using the original user password to encrypt the device secret directly
         * [`UserEncryptionSecret`](../blob/master/client/src/main/scala/stasis/client/encryption/secrets/UserEncryptionSecret.scala)
@@ -30,7 +30,8 @@ not related to it.
 
 ## Usage
 * `UserPassword` - original user password; used for deriving `UserHashedAuthenticationPassword` and `UserHashedEncryptionPassword`
-* `UserHashedAuthenticationPassword` - used for authenticating with an identity service, instead of sending the original user password
+* `UserAuthenticationPassword.Hashed` - used for authenticating with an identity service, instead of sending the original user password
+* `UserAuthenticationPassword.Unhashed` - used for authenticating with an identity service, the original user password is sent to the service (some security is sacrificed for better compatibility with 3rd party identity services)
 * `UserHashedEncryptionPassword` - used for generating `UserEncryptionSecret` crypto material
 * `UserEncryptionSecret` - used for encrypting/decrypting the device secret in local storage
 * `DeviceSecret` - used for generating `DeviceFileSecret` and `DeviceMetadataSecret` crypto material
@@ -40,5 +41,4 @@ not related to it.
 
 ## Drawbacks
 
-* `UserHashedAuthenticationPassword` - the user will not be able to log in directly with the identity service; the service
-would expect the hashed password, but the user will be providing the original one
+* `UserAuthenticationPassword.Hashed` - the user will not be able to log in directly with the identity service, unless it supports this custom hashing scheme; the service would expect the hashed password, but the user will be providing the original one

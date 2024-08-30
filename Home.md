@@ -1,5 +1,8 @@
 Welcome to the `stasis` wiki!
 
+### General
+* [[Releases and Compatibility|General :: Compatibility]]
+
 ### Architecture Documentation
 * [[Backup Entities|Architecture :: Backup Entities]]
 * [[Core Persistence|Architecture :: Core Persistence]]

@@ -34,3 +34,10 @@ Most server tables have the same format so if you are using a different database
 Also, if this feature is not needed, the table does not have to be created. There is no impact on other functionality within the server but the clients will receive errors if they try to push or pull their keys.
 
 ***
+
+### [`v1.1.3`](https://github.com/sndnv/stasis/releases/tag/v1.1.3) - Minor fixes and improvements
+
+#### ⚠️ Breaking changes
+None
+
+***

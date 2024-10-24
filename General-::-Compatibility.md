@@ -10,7 +10,7 @@
 
 #### ⚠️ Breaking changes
 ##### Client file encryption updated
-Because of a major security issue (see [this](https://github.com/sndnv/stasis/commit/5f0d992c41c6fb0442548e0c19e46061edc92435) commit), the per-file encryption key generation was updated. _**This is not backwards compatible so all existing backups will become inaccessible!**_ It is best to truncate the `DATASET_ENTRIES` server table and run new backups for all clients.
+Because of a major security issue (see [this](https://github.com/sndnv/stasis/commit/5f0d992c41c6fb0442548e0c19e46061edc92435) commit), the per-file encryption key generation was updated. _**This is not backwards compatible so all existing backups will become inaccessible!**_ It is best to truncate the `DATASET_ENTRIES` and `MANIFESTS` server tables and run new backups for all clients.
 
 ##### Server API versioning added
 A versioning scheme for the server's API was introduced; this means that clients older than `v1.1.0` will not be able to communicate with newer versions of the server and newer clients will not be able to communicate with older versions of the server. Considering that the `v1.0.0` clients should not be used at all (for security reasons), no compatibility/migration options are available and all servers/clients must be updated.
@@ -39,5 +39,21 @@ Also, if this feature is not needed, the table does not have to be created. Ther
 
 #### ⚠️ Breaking changes
 None
+
+***
+
+### [`v1.2.0`](https://github.com/sndnv/stasis/releases/tag/v1.2.0) - Persistence layer refactor
+
+#### ⚠️ Breaking changes
+##### Apache Geode support removed
+This data store was never really used so support for it was removed.
+
+##### `identity` table changes
+All database tables were refactored to use proper schemas rather than the previous key-value data stores. Automatic migrations at service startup are available, however, _**a database backup should be performed before running this version of `identity`**_. ⚠️ _This migration is destructive and cannot be rolled back._
+
+##### `server` table changes
+All database tables were refactored to use proper schemas rather than the previous key-value data stores. Automatic migrations at service startup are available, however, _**a database backup should be performed before running this version of `server`**_. ⚠️ _This migration is destructive and cannot be rolled back._
+
+Additionally, the `RESERVATIONS` table is no longer used and can be safely dropped. Storage reservations are now kept exclusively in memory and are expected to be dropped on server restarts.
 
 ***

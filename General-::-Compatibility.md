@@ -57,3 +57,10 @@ All database tables were refactored to use proper schemas rather than the previo
 Additionally, the `RESERVATIONS` table is no longer used and can be safely dropped. Storage reservations are now kept exclusively in memory and are expected to be dropped on server restarts.
 
 ***
+
+### [`v1.3.0`](https://github.com/sndnv/stasis/releases/tag/v1.3.0) - UI updates and maintenance
+
+#### ⚠️ Breaking changes
+None
+
+***

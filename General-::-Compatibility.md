@@ -64,3 +64,10 @@ Additionally, the `RESERVATIONS` table is no longer used and can be safely dropp
 None
 
 ***
+
+### [`v1.3.1`](https://github.com/sndnv/stasis/releases/tag/v1.3.1) - Minor bug fixes
+
+#### ⚠️ Breaking changes
+None
+
+***

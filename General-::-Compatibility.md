@@ -1,6 +1,34 @@
-### [`v1.0.0`](https://github.com/sndnv/stasis/releases/tag/v1.0.0) - Initial Release
+### [`v1.3.1`](https://github.com/sndnv/stasis/releases/tag/v1.3.1) - Minor bug fixes
 
-> ⚠️ Due to a bug in the client's file encryption key generation, `v1.0.0` of any of the clients should **NOT** be used!
+_No breaking changes_
+
+***
+
+### [`v1.3.0`](https://github.com/sndnv/stasis/releases/tag/v1.3.0) - UI updates and maintenance
+
+_No breaking changes_
+
+***
+
+### [`v1.2.0`](https://github.com/sndnv/stasis/releases/tag/v1.2.0) - Persistence layer refactor
+
+#### ⚠️ Breaking changes
+##### Apache Geode support removed
+This data store was never really used so support for it was removed.
+
+##### `identity` table changes
+All database tables were refactored to use proper schemas rather than the previous key-value data stores. Automatic migrations at service startup are available, however, _**a database backup should be performed before running this version of `identity`**_. ⚠️ _This migration is destructive and cannot be rolled back._
+
+##### `server` table changes
+All database tables were refactored to use proper schemas rather than the previous key-value data stores. Automatic migrations at service startup are available, however, _**a database backup should be performed before running this version of `server`**_. ⚠️ _This migration is destructive and cannot be rolled back._
+
+Additionally, the `RESERVATIONS` table is no longer used and can be safely dropped. Storage reservations are now kept exclusively in memory and are expected to be dropped on server restarts.
+
+***
+
+### [`v1.1.3`](https://github.com/sndnv/stasis/releases/tag/v1.1.3) - Minor fixes and improvements
+
+_No breaking changes_
 
 ***
 
@@ -35,39 +63,6 @@ Also, if this feature is not needed, the table does not have to be created. Ther
 
 ***
 
-### [`v1.1.3`](https://github.com/sndnv/stasis/releases/tag/v1.1.3) - Minor fixes and improvements
+### [`v1.0.0`](https://github.com/sndnv/stasis/releases/tag/v1.0.0) - Initial Release
 
-#### ⚠️ Breaking changes
-None
-
-***
-
-### [`v1.2.0`](https://github.com/sndnv/stasis/releases/tag/v1.2.0) - Persistence layer refactor
-
-#### ⚠️ Breaking changes
-##### Apache Geode support removed
-This data store was never really used so support for it was removed.
-
-##### `identity` table changes
-All database tables were refactored to use proper schemas rather than the previous key-value data stores. Automatic migrations at service startup are available, however, _**a database backup should be performed before running this version of `identity`**_. ⚠️ _This migration is destructive and cannot be rolled back._
-
-##### `server` table changes
-All database tables were refactored to use proper schemas rather than the previous key-value data stores. Automatic migrations at service startup are available, however, _**a database backup should be performed before running this version of `server`**_. ⚠️ _This migration is destructive and cannot be rolled back._
-
-Additionally, the `RESERVATIONS` table is no longer used and can be safely dropped. Storage reservations are now kept exclusively in memory and are expected to be dropped on server restarts.
-
-***
-
-### [`v1.3.0`](https://github.com/sndnv/stasis/releases/tag/v1.3.0) - UI updates and maintenance
-
-#### ⚠️ Breaking changes
-None
-
-***
-
-### [`v1.3.1`](https://github.com/sndnv/stasis/releases/tag/v1.3.1) - Minor bug fixes
-
-#### ⚠️ Breaking changes
-None
-
-***
+> ⚠️ Due to a bug in the client's file encryption key generation, `v1.0.0` of any of the clients should **NOT** be used!

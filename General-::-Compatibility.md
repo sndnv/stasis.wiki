@@ -1,6 +1,10 @@
-### [`v1.4.0`](https://github.com/sndnv/stasis/releases/tag/v1.4.0) - Device commands and local schedules
+### [`v1.4.1`](https://github.com/sndnv/stasis/releases/tag/v1.4.1) - Migration bug fix
 
 _No breaking changes_
+
+### [`v1.4.0`](https://github.com/sndnv/stasis/releases/tag/v1.4.0) - Device commands and local schedules
+
+_No breaking changes_ but a new `DEVICE_COMMANDS` store was added; by default, this version will _not_ create it on start so use `v1.4.1` instead.
 
 ***
 

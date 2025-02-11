@@ -2,6 +2,7 @@ Welcome to the `stasis` wiki!
 
 ### General
 * [[Releases and Compatibility|General :: Compatibility]]
+* [[Android Client Permissions|General :: Android-Client-Permissions]]
 
 ### Architecture Documentation
 * [[Backup Entities|Architecture :: Backup Entities]]

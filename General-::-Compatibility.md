@@ -1,3 +1,9 @@
+### [`v1.4.0`](https://github.com/sndnv/stasis/releases/tag/v1.4.0) - Device commands and local schedules
+
+_No breaking changes_
+
+***
+
 ### [`v1.3.1`](https://github.com/sndnv/stasis/releases/tag/v1.3.1) - Minor bug fixes
 
 _No breaking changes_

@@ -2,9 +2,13 @@
 
 _No breaking changes_
 
+***
+
 ### [`v1.4.1`](https://github.com/sndnv/stasis/releases/tag/v1.4.1) - Migration bug fixes
 
 _No breaking changes_
+
+***
 
 ### [`v1.4.0`](https://github.com/sndnv/stasis/releases/tag/v1.4.0) - Device commands and local schedules
 

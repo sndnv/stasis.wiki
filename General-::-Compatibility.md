@@ -2,7 +2,9 @@
 
 _No breaking changes_
 
-***### [`v1.4.2`](https://github.com/sndnv/stasis/releases/tag/v1.4.2) - Minor bug fixes and improvements
+***
+
+### [`v1.4.2`](https://github.com/sndnv/stasis/releases/tag/v1.4.2) - Minor bug fixes and improvements
 
 _No breaking changes_
 

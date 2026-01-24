@@ -1,3 +1,15 @@
+### [`v1.6.1`](https://github.com/sndnv/stasis/releases/tag/v1.6.1) - Service discovery and client analytics
+
+_No breaking changes_
+
+***
+
+### [`v1.6.0`](https://github.com/sndnv/stasis/releases/tag/v1.6.0) - Server actions and events
+
+_No breaking changes_ but various server config/environment variables were refactored; warnings will be emitted on service start if deprecated configuration is used and will suggest replacements. Services will continue operating as normal and will respect the old env vars.
+
+***
+
 ### [`v1.5.0`](https://github.com/sndnv/stasis/releases/tag/v1.5.0) - Service discovery and client analytics
 
 _No breaking changes_

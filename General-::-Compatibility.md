@@ -1,3 +1,9 @@
+### [`v1.6.2`](https://github.com/sndnv/stasis/releases/tag/v1.6.2) - Optimizing client memory usage
+
+_No breaking changes_
+
+***
+
 ### [`v1.6.1`](https://github.com/sndnv/stasis/releases/tag/v1.6.1) - Service discovery and client analytics
 
 _No breaking changes_

@@ -1,6 +1,14 @@
+### [`v1.7.1`](https://github.com/sndnv/stasis/releases/tag/v1.7.1) - Minor bug fixes
+
+_No breaking changes_
+
+***
+
 ### [`v1.7.0`](https://github.com/sndnv/stasis/releases/tag/v1.7.0) - Optimizing client UX and analytics
 
 The `DATASET_ENTRIES` store has two new columns - `CHANGES` and `SIZE`; there's an automatic migration available so no action is needed. The data stored in the `FAILURES` column of the `ANALYTICS_ENTRIES` store has a new schema but it is backwards compatible; no action is needed.
+
+> ⚠️ Due to a bug in the `DATASET_ENTRIES` migration action, version `1.7.1` should be used instead!
 
 ***
 

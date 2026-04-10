@@ -1,4 +1,4 @@
-### [`v1.7.4`](https://github.com/sndnv/stasis/releases/tag/v1.7.1) - Adds publishing of both amd64 arm64 docker images
+### [`v1.7.4`](https://github.com/sndnv/stasis/releases/tag/v1.7.1) - Adds publishing of both amd64 and arm64 docker images
 
 _No changes to the services or clients_
 
